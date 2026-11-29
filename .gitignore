@@ -4,7 +4,7 @@
 .pnp.js
 
 # Build and Production Outputs
-dist/
+
 build/
 *.tsbuildinfo
 
